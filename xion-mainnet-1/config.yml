@@ -2,12 +2,12 @@
 source-id: "xion-mainnet-1"
 config-version: 1
 properties:
-  title: "XION"
+  title: "Verona"
   hex: "#000000"
   logo: "ar://YTPWZRQ5-ORhqSXH03uCXMSQe4vqNxeuIQrirAmke9U"
-  description: "XION empowers developers to build, launch and scale consumer-ready products from the ground up, removing technical barriers for all users through its Chain Abstraction."
-  website: https://xion.burnt.com/
-  docs: https://docs.burnt.com/xion
+  description: "Verona is the intelligence layer for AI. It makes user-verified data portable, private, and programmable, so agents can transact on information the user actually owns."
+  website: https://verona.dev
+  docs: https://docs.verona.dev
 
 codebase:
   git-url: https://github.com/burnt-labs/xion
@@ -58,6 +58,86 @@ codebase:
         commit: "133282bfba15139e8b9c39de547b6a937a483c37"
         go-version: "go1.23"
         ksync-engine: "cometbft-v0.38"
+      - name: "v17"
+        height: 5942000
+        recommended-version: "v17.1.2"
+        commit: "3e8f48e5788c93ed63566870131e780e7ec55e94"
+        go-version: "go1.23"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v18"
+        height: 7020000
+        recommended-version: "v18.0.2"
+        commit: "44f58d6acf80c5592a0b4dbbb8fb75591bb60fca"
+        go-version: "go1.23"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v19"
+        height: 9150000
+        recommended-version: "v19.0.2"
+        commit: "01306d75f703c326b9a9088a796682378f2d2b54"
+        go-version: "go1.23"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v20"
+        height: 10930000
+        recommended-version: "v20.0.0"
+        commit: "2f469e6545aad1c98ff4d6ce444d1a8b1401c0e0"
+        go-version: "go1.23"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v21"
+        height: 12690000
+        recommended-version: "v21.0.1"
+        commit: "3102577cbc37e77d6e353c2a354879b380a4d5b8"
+        go-version: "go1.24"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v25"
+        height: 16425000
+        recommended-version: "v25.0.1"
+        commit: "20550cfb72e03aaaf767934fa163a8acbaefdb10"
+        go-version: "go1.25"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v28"
+        height: 18912000
+        recommended-version: "v28.1.0"
+        commit: "0ae6add4414da4dc3d7e24457791d81be936cb64"
+        go-version: "go1.25"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v29"
+        height: 20665000
+        recommended-version: "v29.0.1"
+        commit: "ccf4eaeec4484281c7608c415289e7ab1b309e01"
+        go-version: "go1.25"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v30"
+        height: 21889000
+        recommended-version: "v30.0.0"
+        commit: "5bc476b2752afff3e48eb18fe7806110f1a85cc7"
+        go-version: "go1.25"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v31"
+        height: 23972161
+        recommended-version: "v31.0.0"
+        commit: "20443561f8613c5a93bdee2eb461f237bdde3a0c"
+        go-version: "go1.25"
+        ksync-engine: "cometbft-v0.38"
+      - name: "v32"
+        height: 24718000
+        recommended-version: "v32.0.0"
+        commit: "9b0acaffc126cf10e270bb12a7123a4168882870"
+        go-version: "go1.26"
+      - name: "v33"
+        height: 24852000
+        recommended-version: "v33.0.2"
+        commit: "202ce1cd4adbc7441f9c30e83fc2affa26326a6a"
+        go-version: "go1.26"
+      - name: "v34"
+        height: 26271000
+        recommended-version: "v34.0.0"
+        commit: "a67c69b6714c3444313b3f89b18c8150e762eef6"
+        go-version: "go1.26"
+      - name: "v35"
+        height: 27328000
+        recommended-version: "v35.0.1"
+        commit: "be3862fe3b58d5f50c0e9442a88890b3496dce13"
+        go-version: "go1.26"
 
 networks:
   # Mainnet pools
@@ -71,7 +151,7 @@ networks:
       ksync:
         binary-name: "xiond"
         block-sync-pool: 16
-        docs-url: "https://docs.burnt.com/xion"
+        docs-url: "https://docs.verona.dev"
         state-sync-pool: 17
 
   # Testnet pools
@@ -85,5 +165,5 @@ networks:
       ksync:
         binary-name: "xiond"
         block-sync-pool: 36
-        docs-url: "https://docs.burnt.com/xion"
+        docs-url: "https://docs.verona.dev"
         state-sync-pool: 37
